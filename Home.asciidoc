@@ -1,9 +1,2 @@
 Welcome to the *Upload Files to Oracle Fusion* wiki!
 
-*Oracle Fusion*:
-
-*ADP*:
-
-*SOAPUI*:
-
-
