@@ -1,1 +1,3 @@
 Program flow Scheme:
+
+image::https://i.imgur.com/3Rhexzx.png[Scheme]
