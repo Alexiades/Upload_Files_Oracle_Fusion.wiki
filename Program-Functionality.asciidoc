@@ -1,5 +1,6 @@
 *Main Page:*
 
+image::https://i.imgur.com/cj8u3GB.png[Main Menu]
 
 *Configuration Page:*
 
