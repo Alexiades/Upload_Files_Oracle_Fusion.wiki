@@ -2,3 +2,5 @@
 
 
 *Configuration Page:*
+
+image::https://i.imgur.com/JOjoBpF.png[Configuration Menu]
