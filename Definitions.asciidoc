@@ -1,5 +1,7 @@
-*Oracle Fusion*:
+*Oracle Fusion*:  Enterprise resource planning software applications from Oracle Corporation. It is distributed across various product families; including financial management, human capital management, customer relationship management, supply chain management, procurement, governance, and project portfolio. 
 
-*ADP*:
+Webpage: https://www.oracle.com/middleware/index.html[Oracle Fusion]
 
-*SOAPUI*:
+*ADP*: Is an administrative services offering (ASO) that allows small businesses to outsource recruitment, payroll, benefits, training and more to ADP.
+
+Webpage: https://www.adp.com/[ADP]
