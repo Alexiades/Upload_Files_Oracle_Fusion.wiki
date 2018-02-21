@@ -1,5 +1,7 @@
-https://github.com/Alexiades/Upload_Files_Oracle_Fusion/wiki[HOME]
+https://github.com/Alexiades/Upload_Files_Oracle_Fusion/wiki[Home]
 
-*Program Explanation Flow*
+https://github.com/Alexiades/Upload_Files_Oracle_Fusion/wiki/Definitions[Definitions]
 
-*Program Funcionallaty*
+https://github.com/Alexiades/Upload_Files_Oracle_Fusion/wiki/Program-flow-explanation[Program Flow]
+
+https://github.com/Alexiades/Upload_Files_Oracle_Fusion/wiki/Program-Functionality[Program Interface]
